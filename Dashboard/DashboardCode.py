@@ -48,11 +48,11 @@ pio.templates["Okabe–Ito"] = pio.templates["plotly"].update(
 pio.templates.default = "Okabe–Ito"
 
 #Read data from files 
-personal = pd.read_csv("Datasets/PersonalAirportMerge.csv")
+personal = pd.read_csv("Dashboard/Datasets/PersonalAirportMerge.csv")
 
-domestic = pd.read_csv("Datasets/CleanDomesticDataset.csv")
+domestic = pd.read_csv("Dashboard/Datasets/CleanDomesticDataset.csv")
 
-airports = pd.read_csv("Datasets/AirportInfo.csv")
+airports = pd.read_csv("Dashboard/Datasets/AirportInfo.csv")
 
 #Tab 1 - My stats facilitation
 #create the airport map
@@ -309,10 +309,10 @@ with tab_1:
     left_column, right_column = st.columns([1, 1])
     with left_column:
         st.markdown(f"This is an Airbus A320:")
-        st.image("Images/A320.jpeg", caption="Airbus A320. Photo taken at Aberdeen airport by Stuart Philpot.", use_container_width=True)
+        st.image("Dashboard/Images/A320.jpeg", caption="Airbus A320. Photo taken at Aberdeen airport by Stuart Philpot.", use_container_width=True)
     with right_column:
         st.markdown(f"This is a Boeing 787:")
-        st.image("Images/CAN05153.jpg", caption="Boeing 787. Photo taken at Heathrow airport by Stuart Philpot.", use_container_width=True)
+        st.image("Dashboard/Images/CAN05153.jpg", caption="Boeing 787. Photo taken at Heathrow airport by Stuart Philpot.", use_container_width=True)
 
     #manufactuer pi chart
     left_column, right_column = st.columns([1, 2])
@@ -357,7 +357,7 @@ We then spent 5 Hours and 18 Minutes waiting for permision to take off. I think 
 We were one of only 30 flights to take off at Heathrow that afternoon.  \n So I was pretty lucky to have made it to Edinburgh at all.
 """)
     with right_column:
-        st.image("Images/BBCNews.jpg", use_container_width=True)
+        st.image("Dashoard/Images/BBCNews.jpg", use_container_width=True)
         st.page_link(page="https://www.bbc.co.uk/news/articles/ce8x3dp1zpxo", label="BBC News report on air trafic control failure")
 
 #Me Vs. The British Public
@@ -470,9 +470,9 @@ with tab_2:
 
     def delay_comparison_image():
         if (avg_delay_vs.loc[avg_delay_vs["Flight ID"] == dom_flight_id,"My Delay"].iloc[0]) > float(avg_delay['Average Delay'].iloc[0]):
-            return st.image("Images/disappointed-face_1f61e.png", use_container_width=True)
+            return st.image("Dashboard/Images/disappointed-face_1f61e.png", use_container_width=True)
         else:
-            return st.image("Images/partying-face_1f973.png", use_container_width=True)
+            return st.image("Dashboard/Images/partying-face_1f973.png", use_container_width=True)
     st.markdown(f"## How did my flight compare with the average?")
     left_column, centre_column, right_column = st.columns([2, 1, 0.5])
     with left_column:
