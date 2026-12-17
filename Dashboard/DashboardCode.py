@@ -357,7 +357,7 @@ We then spent 5 Hours and 18 Minutes waiting for permision to take off. I think 
 We were one of only 30 flights to take off at Heathrow that afternoon.  \n So I was pretty lucky to have made it to Edinburgh at all.
 """)
     with right_column:
-        st.image("Dashoard/Images/BBCNews.jpg", use_container_width=True)
+        st.image("Dashboard/Images/BBCNews.jpg", use_container_width=True)
         st.page_link(page="https://www.bbc.co.uk/news/articles/ce8x3dp1zpxo", label="BBC News report on air trafic control failure")
 
 #Me Vs. The British Public
